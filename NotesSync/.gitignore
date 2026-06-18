@@ -1,0 +1,35 @@
+# Build results
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# NuGet
+packages/
+*.nupkg
+
+# Publish
+*.pubxml
+*.publishproj
+
+# Test results
+TestResults/
+*.trx
+
+# Runtime data / logs (генерируются приложением)
+Logs/
+NotesSync/Data/
+NotesSync/Cloud/
+
+# Backup / temp
+*.bak
+*.tmp
+Cloud/
